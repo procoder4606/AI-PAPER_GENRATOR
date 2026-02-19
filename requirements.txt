@@ -1,0 +1,5 @@
+openai
+python-docx
+streamlit
+pydantic
+python-dotenv
